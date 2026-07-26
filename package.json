@@ -1,6 +1,6 @@
 {
   "name": "@lucid-softworks/deep-equal",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "description": "Cycle-safe structural equality for common JavaScript data types.",
   "keywords": [
     "deep",
